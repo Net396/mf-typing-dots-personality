@@ -9,6 +9,8 @@ import os
 # Gemini had essay-then-peace; "deleted their whole
 # personality" raises the stakes, and "on read in real time"
 # names the feeling every watcher of typing dots knows.
+# Revision after running it: 87 of 140 chars; brevity suits
+# a moment defined by a message that never arrived.
 TEXT = (
     "They typed an essay, deleted their whole personality, "
     "and left me on read in real time."
